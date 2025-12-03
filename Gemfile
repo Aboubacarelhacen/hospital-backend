@@ -43,7 +43,7 @@ group :development, :test do
   # RSpec for TDD
   gem "rspec-rails", "~> 6.1"
   gem "factory_bot_rails", "~> 6.4"
-  gem "faker", "~> 3.2"
+  gem "faker", "~> 3.5"
   gem "shoulda-matchers", "~> 6.0"
   gem "database_cleaner-active_record"
 end
